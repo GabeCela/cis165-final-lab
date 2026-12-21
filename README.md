@@ -247,3 +247,14 @@ student.txt temporarily renamed to student_bak.txt
   Zoe         1066       2.7
   
 * **Console Output:** Successfully sorted 5 student records into sorted_student.txt.
+
+## 7. Explain The Code
+
+* **Reading & Parallel Arrays:**
+* A while loop reads names[count], ids[count], and gpas[count] together from each line. During sorting, whenever two names swap at j and j + 1, their matching ids and gpas swap too.
+* **Bubble Sort Pass 1 trace:**
+* Adjacent names compare alphabetically: Alex/Maria stay; Maria swaps with John, then Zoe swaps with Brian, leaving Zoe at the end (Alex, John, Maria, Brian, Zoe).
+* **Sorted & Reverse Inputs:**
+* Fixed outer/inner loop bounds (count - 1 and count - i - 1) perform zero swaps when sorted and all necessary swaps when reversed.
+* **Files & Formatting:**
+* fstream reads student.txt from the working directory, is_open() halts safely on missing files, and setw aligns output columns.
